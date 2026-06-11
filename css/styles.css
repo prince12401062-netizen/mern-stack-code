@@ -1,0 +1,13 @@
+.container{
+  background-color: bisque;
+  height:100vh
+}
+.box{
+  padding:25px;
+  border:2px solid;
+  height: auto;
+  width : 30%;
+  float: left;
+background-color:rgb(157, 157, 212)
+
+}

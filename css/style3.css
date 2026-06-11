@@ -1,0 +1,16 @@
+body{
+  background-image: url("../Prin.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+  }
+/* .box{
+  border: 2px solid;
+  background-color:aqua;
+}
+
+.box1{
+    background-color: bisque;
+  height:100vh;
+} */
